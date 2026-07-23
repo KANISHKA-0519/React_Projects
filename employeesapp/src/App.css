@@ -1,0 +1,22 @@
+
+a, button {
+  display: inline-block;
+  margin: 3px 5px;
+  padding: 5px 5px;
+  border-radius: 3px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+}
+
+a.dark,
+button.dark {
+  background-color: #333;
+  color: #eee;
+}
+
+a.light,
+button.light {
+  background-color: #eee;
+  color: #333;
+}
